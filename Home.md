@@ -63,3 +63,10 @@ Je nach dem ob es Kunden oder Projekte sind werden die passenden Funktionen ausg
 
 * ####eingabe_detail_edit.tpl####
  * Diese Seite biete ein Eingabemaske zum Editieren von **Projekt- oder Kundendaten**.
+
+
+###tabellen_bearbeitung.js###
+
+Hier ist die Logik zur *Auswahl des Tabellen Einträge* und Ihre weitergabe implementiert. Es wird zu Beginn überprüft ob bereits ein Elemnent ausgewählt wurde. Wenn ja, wird es zurück gesetzt und ein neues Elemtnt als Selected markiert.
+
+Bei der Weitergabe der Daten wird das Aktuell ausgewälte Element genommen und davon die *ID* weitergeleitet um das in den edit(self) funktionen verarbeitet zu werden.
