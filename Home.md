@@ -69,4 +69,15 @@ Je nach dem ob es Kunden oder Projekte sind werden die passenden Funktionen ausg
 
 Hier ist die Logik zur *Auswahl des Tabellen Einträge* und Ihre weitergabe implementiert. Es wird zu Beginn überprüft ob bereits ein Elemnent ausgewählt wurde. Wenn ja, wird es zurück gesetzt und ein neues Elemtnt als Selected markiert.
 
-Bei der Weitergabe der Daten wird das Aktuell ausgewälte Element genommen und davon die *ID* weitergeleitet um das in den edit(self) funktionen verarbeitet zu werden.
+Bei der Weitergabe der Daten wird das Aktuell ausgewälte Element genommen und davon die *ID* weitergeleitet um das in den Server funktionen verarbeitet zu werden.
+
+###eingabe_detail_edit.js###
+
+Hier ist die Logik zur weitegabe der Daten, welche editiert wurden implementiert. Dabei werden die Daten zwischen gespeichert Überprüft und dann an den Server Weitergegeben.
+
+
+###Json-Dateien##
+
+###Kunden-&Projektdaten.json###
+
+Dort sind die *Projekt- und Kundendaten* gespeichert.
